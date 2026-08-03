@@ -2,6 +2,24 @@
   "name": "safegate-admin",
   "private": true,
   "version": "1.0.0",
+  "description": "Panel web administrativo de SafeGate para gestion de usuarios, residencias, visitantes, accesos y auditoria en tiempo real.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DavidPilaguano/SafeGateAdmin.git"
+  },
+  "keywords": [
+    "react",
+    "typescript",
+    "vite",
+    "firebase",
+    "firestore",
+    "admin-dashboard",
+    "access-control",
+    "residential-security",
+    "vercel"
+  ],
+  "author": "David Pilaguano",
+  "license": "UNLICENSED",
   "type": "module",
   "scripts": {
     "dev": "vite",
